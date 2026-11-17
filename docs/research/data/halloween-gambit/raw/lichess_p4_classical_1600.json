@@ -1,0 +1,134 @@
+{
+ "white": 3174,
+ "draws": 219,
+ "black": 2854,
+ "moves": [
+  {
+   "uci": "c6e5",
+   "san": "Nxe5",
+   "averageRating": 1686,
+   "white": 3092,
+   "draws": 209,
+   "black": 2803,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8c5",
+   "san": "Bc5",
+   "averageRating": 1695,
+   "white": 16,
+   "draws": 2,
+   "black": 25,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f6e4",
+   "san": "Nxe4",
+   "averageRating": 1582,
+   "white": 20,
+   "draws": 0,
+   "black": 8,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d7d6",
+   "san": "d6",
+   "averageRating": 1641,
+   "white": 17,
+   "draws": 3,
+   "black": 3,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d8e7",
+   "san": "Qe7",
+   "averageRating": 1650,
+   "white": 13,
+   "draws": 3,
+   "black": 4,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8b4",
+   "san": "Bb4",
+   "averageRating": 1694,
+   "white": 6,
+   "draws": 0,
+   "black": 4,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8d6",
+   "san": "Bd6",
+   "averageRating": 1648,
+   "white": 5,
+   "draws": 0,
+   "black": 3,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d7d5",
+   "san": "d5",
+   "averageRating": 1630,
+   "white": 3,
+   "draws": 0,
+   "black": 2,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a7a6",
+   "san": "a6",
+   "averageRating": 1733,
+   "white": 1,
+   "draws": 1,
+   "black": 0,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8e7",
+   "san": "Be7",
+   "averageRating": 1703,
+   "white": 0,
+   "draws": 1,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c6d4",
+   "san": "Nd4",
+   "averageRating": 1425,
+   "white": 1,
+   "draws": 0,
+   "black": 0,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h8g8",
+   "san": "Rg8",
+   "averageRating": 1619,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game: Halloween Gambit"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6%2Cf3e5&speeds=classical&ratings=1600&moves=20&topGames=0&recentGames=0"
+}

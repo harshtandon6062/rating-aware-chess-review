@@ -1,0 +1,114 @@
+{
+ "white": 26043,
+ "draws": 2116,
+ "black": 22804,
+ "moves": [
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 2327,
+   "white": 25996,
+   "draws": 2113,
+   "black": 22739,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f2f4",
+   "san": "f4",
+   "averageRating": 2346,
+   "white": 27,
+   "draws": 2,
+   "black": 25,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 2314,
+   "white": 18,
+   "draws": 1,
+   "black": 30,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 2241,
+   "white": 1,
+   "draws": 0,
+   "black": 3,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 2294,
+   "white": 0,
+   "draws": 0,
+   "black": 3,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1d3",
+   "san": "Bd3",
+   "averageRating": 1214,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d1h5",
+   "san": "Qh5",
+   "averageRating": 2629,
+   "white": 1,
+   "draws": 0,
+   "black": 0,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f2f3",
+   "san": "f3",
+   "averageRating": 2464,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 2209,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 2355,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game: Halloween Gambit"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6%2Cf3e5%2Cc6e5&speeds=bullet&ratings=2200&moves=20&topGames=0&recentGames=0"
+}

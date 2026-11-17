@@ -1,0 +1,124 @@
+{
+ "white": 36366,
+ "draws": 2082,
+ "black": 30295,
+ "moves": [
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 2091,
+   "white": 36193,
+   "draws": 2075,
+   "black": 30110,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f2f4",
+   "san": "f4",
+   "averageRating": 2046,
+   "white": 130,
+   "draws": 6,
+   "black": 121,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 2081,
+   "white": 34,
+   "draws": 1,
+   "black": 39,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 1989,
+   "white": 2,
+   "draws": 0,
+   "black": 9,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 2039,
+   "white": 2,
+   "draws": 0,
+   "black": 7,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 2128,
+   "white": 3,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f2f3",
+   "san": "f3",
+   "averageRating": 2201,
+   "white": 1,
+   "draws": 0,
+   "black": 3,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 2152,
+   "white": 1,
+   "draws": 0,
+   "black": 2,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d1g4",
+   "san": "Qg4",
+   "averageRating": 2172,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "b2b3",
+   "san": "b3",
+   "averageRating": 2048,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g3",
+   "san": "g3",
+   "averageRating": 2016,
+   "white": 0,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game: Halloween Gambit"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6%2Cf3e5%2Cc6e5&speeds=bullet&ratings=2000&moves=20&topGames=0&recentGames=0"
+}

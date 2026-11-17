@@ -1,0 +1,235 @@
+{
+ "white": 126767,
+ "draws": 14235,
+ "black": 132820,
+ "moves": [
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 1673,
+   "white": 46063,
+   "draws": 5106,
+   "black": 52543,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Italian Variation"
+   }
+  },
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 1681,
+   "white": 29643,
+   "draws": 3404,
+   "black": 28312,
+   "game": null,
+   "opening": {
+    "eco": "C48",
+    "name": "Four Knights Game: Spanish Variation"
+   }
+  },
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 1686,
+   "white": 28627,
+   "draws": 3060,
+   "black": 25571,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Scotch Variation"
+   }
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 1662,
+   "white": 6809,
+   "draws": 956,
+   "black": 9307,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a3",
+   "san": "a3",
+   "averageRating": 1683,
+   "white": 6022,
+   "draws": 735,
+   "black": 6066,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Gunsberg Variation"
+   }
+  },
+  {
+   "uci": "f3e5",
+   "san": "Nxe5",
+   "averageRating": 1699,
+   "white": 3157,
+   "draws": 213,
+   "black": 2794,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Halloween Gambit"
+   }
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 1683,
+   "white": 2475,
+   "draws": 271,
+   "black": 2550,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h3",
+   "san": "h3",
+   "averageRating": 1676,
+   "white": 1671,
+   "draws": 210,
+   "black": 1791,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g3",
+   "san": "g3",
+   "averageRating": 1675,
+   "white": 886,
+   "draws": 123,
+   "black": 1149,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Glek System"
+   }
+  },
+  {
+   "uci": "b2b3",
+   "san": "b3",
+   "averageRating": 1657,
+   "white": 514,
+   "draws": 48,
+   "black": 758,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1d3",
+   "san": "Bd3",
+   "averageRating": 1622,
+   "white": 332,
+   "draws": 40,
+   "black": 766,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 1634,
+   "white": 296,
+   "draws": 33,
+   "black": 512,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Naroditsky Variation"
+   }
+  },
+  {
+   "uci": "f3g5",
+   "san": "Ng5",
+   "averageRating": 1633,
+   "white": 100,
+   "draws": 9,
+   "black": 240,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d1e2",
+   "san": "Qe2",
+   "averageRating": 1593,
+   "white": 36,
+   "draws": 10,
+   "black": 117,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a4",
+   "san": "a4",
+   "averageRating": 1662,
+   "white": 66,
+   "draws": 6,
+   "black": 84,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h4",
+   "san": "h4",
+   "averageRating": 1613,
+   "white": 26,
+   "draws": 3,
+   "black": 59,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3b5",
+   "san": "Nb5",
+   "averageRating": 1619,
+   "white": 4,
+   "draws": 3,
+   "black": 56,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "b2b4",
+   "san": "b4",
+   "averageRating": 1610,
+   "white": 12,
+   "draws": 0,
+   "black": 38,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g4",
+   "san": "g4",
+   "averageRating": 1607,
+   "white": 5,
+   "draws": 2,
+   "black": 32,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3e2",
+   "san": "Ne2",
+   "averageRating": 1616,
+   "white": 7,
+   "draws": 0,
+   "black": 13,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6&speeds=classical&ratings=1600&moves=20&topGames=0&recentGames=0"
+}

@@ -1,0 +1,235 @@
+{
+ "white": 4302503,
+ "draws": 415370,
+ "black": 3937266,
+ "moves": [
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 1887,
+   "white": 1258538,
+   "draws": 123125,
+   "black": 1309689,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Italian Variation"
+   }
+  },
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 1895,
+   "white": 1289712,
+   "draws": 123775,
+   "black": 1041039,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Scotch Variation"
+   }
+  },
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 1893,
+   "white": 964675,
+   "draws": 95123,
+   "black": 828273,
+   "game": null,
+   "opening": {
+    "eco": "C48",
+    "name": "Four Knights Game: Spanish Variation"
+   }
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 1875,
+   "white": 296835,
+   "draws": 32271,
+   "black": 319534,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3e5",
+   "san": "Nxe5",
+   "averageRating": 1904,
+   "white": 181307,
+   "draws": 10678,
+   "black": 143425,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Halloween Gambit"
+   }
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 1890,
+   "white": 97221,
+   "draws": 9595,
+   "black": 88216,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a3",
+   "san": "a3",
+   "averageRating": 1894,
+   "white": 87455,
+   "draws": 8578,
+   "black": 79943,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Gunsberg Variation"
+   }
+  },
+  {
+   "uci": "h2h3",
+   "san": "h3",
+   "averageRating": 1889,
+   "white": 63480,
+   "draws": 6284,
+   "black": 61544,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g3",
+   "san": "g3",
+   "averageRating": 1900,
+   "white": 35319,
+   "draws": 3365,
+   "black": 32926,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Glek System"
+   }
+  },
+  {
+   "uci": "b2b3",
+   "san": "b3",
+   "averageRating": 1873,
+   "white": 11646,
+   "draws": 1169,
+   "black": 13458,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 1893,
+   "white": 5388,
+   "draws": 416,
+   "black": 5170,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Naroditsky Variation"
+   }
+  },
+  {
+   "uci": "f1d3",
+   "san": "Bd3",
+   "averageRating": 1855,
+   "white": 4398,
+   "draws": 438,
+   "black": 6125,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a4",
+   "san": "a4",
+   "averageRating": 1904,
+   "white": 2822,
+   "draws": 240,
+   "black": 2652,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3g5",
+   "san": "Ng5",
+   "averageRating": 1856,
+   "white": 1302,
+   "draws": 99,
+   "black": 1830,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h4",
+   "san": "h4",
+   "averageRating": 1869,
+   "white": 793,
+   "draws": 60,
+   "black": 847,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d1e2",
+   "san": "Qe2",
+   "averageRating": 1842,
+   "white": 480,
+   "draws": 47,
+   "black": 797,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3e2",
+   "san": "Ne2",
+   "averageRating": 1870,
+   "white": 324,
+   "draws": 26,
+   "black": 460,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3d4",
+   "san": "Nd4",
+   "averageRating": 1896,
+   "white": 89,
+   "draws": 9,
+   "black": 214,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "e1e2",
+   "san": "Ke2",
+   "averageRating": 1883,
+   "white": 109,
+   "draws": 17,
+   "black": 185,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3g1",
+   "san": "Ng1",
+   "averageRating": 1893,
+   "white": 106,
+   "draws": 11,
+   "black": 148,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6&speeds=bullet%2Cblitz%2Crapid%2Cclassical&ratings=1800&moves=20&topGames=0&recentGames=0"
+}

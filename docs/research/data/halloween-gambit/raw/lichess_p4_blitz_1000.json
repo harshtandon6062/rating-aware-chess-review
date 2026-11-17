@@ -1,0 +1,214 @@
+{
+ "white": 82927,
+ "draws": 5578,
+ "black": 70966,
+ "moves": [
+  {
+   "uci": "c6e5",
+   "san": "Nxe5",
+   "averageRating": 1109,
+   "white": 77473,
+   "draws": 5105,
+   "black": 66456,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8c5",
+   "san": "Bc5",
+   "averageRating": 1107,
+   "white": 1513,
+   "draws": 112,
+   "black": 1720,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f6e4",
+   "san": "Nxe4",
+   "averageRating": 1071,
+   "white": 1073,
+   "draws": 131,
+   "black": 584,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d7d6",
+   "san": "d6",
+   "averageRating": 1095,
+   "white": 932,
+   "draws": 82,
+   "black": 710,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8b4",
+   "san": "Bb4",
+   "averageRating": 1103,
+   "white": 584,
+   "draws": 47,
+   "black": 492,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d8e7",
+   "san": "Qe7",
+   "averageRating": 1098,
+   "white": 401,
+   "draws": 37,
+   "black": 316,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d7d5",
+   "san": "d5",
+   "averageRating": 1097,
+   "white": 282,
+   "draws": 24,
+   "black": 238,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8d6",
+   "san": "Bd6",
+   "averageRating": 1090,
+   "white": 268,
+   "draws": 18,
+   "black": 183,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c6d4",
+   "san": "Nd4",
+   "averageRating": 1095,
+   "white": 91,
+   "draws": 3,
+   "black": 67,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f8e7",
+   "san": "Be7",
+   "averageRating": 1127,
+   "white": 75,
+   "draws": 5,
+   "black": 59,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g7g6",
+   "san": "g6",
+   "averageRating": 1101,
+   "white": 58,
+   "draws": 3,
+   "black": 36,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h7h6",
+   "san": "h6",
+   "averageRating": 1104,
+   "white": 38,
+   "draws": 1,
+   "black": 34,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a7a6",
+   "san": "a6",
+   "averageRating": 1109,
+   "white": 29,
+   "draws": 4,
+   "black": 25,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h7h5",
+   "san": "h5",
+   "averageRating": 1108,
+   "white": 23,
+   "draws": 1,
+   "black": 18,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "b7b6",
+   "san": "b6",
+   "averageRating": 1098,
+   "white": 24,
+   "draws": 2,
+   "black": 10,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f6g4",
+   "san": "Ng4",
+   "averageRating": 1080,
+   "white": 19,
+   "draws": 0,
+   "black": 6,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a7a5",
+   "san": "a5",
+   "averageRating": 1025,
+   "white": 4,
+   "draws": 2,
+   "black": 2,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c6e7",
+   "san": "Ne7",
+   "averageRating": 1065,
+   "white": 5,
+   "draws": 0,
+   "black": 2,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c6b4",
+   "san": "Nb4",
+   "averageRating": 1050,
+   "white": 5,
+   "draws": 0,
+   "black": 2,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h8g8",
+   "san": "Rg8",
+   "averageRating": 993,
+   "white": 5,
+   "draws": 0,
+   "black": 1,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game: Halloween Gambit"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6%2Cf3e5&speeds=blitz&ratings=1000&moves=20&topGames=0&recentGames=0"
+}

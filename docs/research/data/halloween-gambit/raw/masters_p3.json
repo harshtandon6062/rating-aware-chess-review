@@ -1,0 +1,390 @@
+{
+ "white": 4730,
+ "draws": 9470,
+ "black": 4055,
+ "moves": [
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 2403,
+   "white": 2084,
+   "draws": 3686,
+   "black": 1572,
+   "game": null,
+   "opening": {
+    "eco": "C48",
+    "name": "Four Knights Game: Spanish Variation"
+   }
+  },
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 2382,
+   "white": 1340,
+   "draws": 4083,
+   "black": 1487,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Scotch Variation"
+   }
+  },
+  {
+   "uci": "g2g3",
+   "san": "g3",
+   "averageRating": 2402,
+   "white": 667,
+   "draws": 815,
+   "black": 455,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Glek System"
+   }
+  },
+  {
+   "uci": "a2a3",
+   "san": "a3",
+   "averageRating": 2373,
+   "white": 266,
+   "draws": 312,
+   "black": 206,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Gunsberg Variation"
+   }
+  },
+  {
+   "uci": "h2h3",
+   "san": "h3",
+   "averageRating": 2415,
+   "white": 134,
+   "draws": 211,
+   "black": 100,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 2391,
+   "white": 120,
+   "draws": 143,
+   "black": 89,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 2365,
+   "white": 42,
+   "draws": 114,
+   "black": 78,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Italian Variation"
+   }
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 2423,
+   "white": 29,
+   "draws": 53,
+   "black": 24,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Naroditsky Variation"
+   }
+  },
+  {
+   "uci": "a2a4",
+   "san": "a4",
+   "averageRating": 2400,
+   "white": 29,
+   "draws": 38,
+   "black": 22,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 2316,
+   "white": 8,
+   "draws": 10,
+   "black": 7,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3e5",
+   "san": "Nxe5",
+   "averageRating": 2290,
+   "white": 6,
+   "draws": 0,
+   "black": 10,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Halloween Gambit"
+   }
+  },
+  {
+   "uci": "a1b1",
+   "san": "Rb1",
+   "averageRating": 2462,
+   "white": 4,
+   "draws": 4,
+   "black": 5,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1d3",
+   "san": "Bd3",
+   "averageRating": 2277,
+   "white": 1,
+   "draws": 1,
+   "black": 0,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "topGames": [
+  {
+   "uci": "h2h3",
+   "id": "rH54IBK6",
+   "winner": null,
+   "black": {
+    "name": "Caruana, Fabiano",
+    "rating": 2835
+   },
+   "white": {
+    "name": "Carlsen, Magnus",
+    "rating": 2863
+   },
+   "year": 2020,
+   "month": "2020-04"
+  },
+  {
+   "uci": "c3d5",
+   "id": "bjSF8DMw",
+   "winner": null,
+   "black": {
+    "name": "Carlsen, M.",
+    "rating": 2839
+   },
+   "white": {
+    "name": "Nakamura, Hi",
+    "rating": 2816
+   },
+   "year": 2025,
+   "month": "2025-10"
+  },
+  {
+   "uci": "d2d4",
+   "id": "EG8FFMmO",
+   "winner": null,
+   "black": {
+    "name": "Ding Liren",
+    "rating": 2804
+   },
+   "white": {
+    "name": "Carlsen, M.",
+    "rating": 2839
+   },
+   "year": 2018,
+   "month": "2018-10"
+  },
+  {
+   "uci": "f1b5",
+   "id": "dUpyzpF3",
+   "winner": null,
+   "black": {
+    "name": "Nakamura, Hi",
+    "rating": 2804
+   },
+   "white": {
+    "name": "Carlsen, M.",
+    "rating": 2837
+   },
+   "year": 2025,
+   "month": "2025-06"
+  },
+  {
+   "uci": "d2d4",
+   "id": "RPabtEQR",
+   "winner": null,
+   "black": {
+    "name": "Aronian, L..",
+    "rating": 2781
+   },
+   "white": {
+    "name": "Carlsen, M..",
+    "rating": 2847
+   },
+   "year": 2021,
+   "month": "2021-03"
+  },
+  {
+   "uci": "d2d4",
+   "id": "FgcLxkzN",
+   "winner": null,
+   "black": {
+    "name": "Giri, A..",
+    "rating": 2764
+   },
+   "white": {
+    "name": "Carlsen, M..",
+    "rating": 2862
+   },
+   "year": 2020,
+   "month": "2020-11"
+  },
+  {
+   "uci": "d2d4",
+   "id": "mruOLnSI",
+   "winner": null,
+   "black": {
+    "name": "Aronian, Levon",
+    "rating": 2825
+   },
+   "white": {
+    "name": "Kramnik, Vladimir",
+    "rating": 2801
+   },
+   "year": 2012,
+   "month": "2012-06"
+  },
+  {
+   "uci": "d2d4",
+   "id": "oMqhaP0J",
+   "winner": null,
+   "black": {
+    "name": "Nakamura, Hi",
+    "rating": 2761
+   },
+   "white": {
+    "name": "Carlsen, M.",
+    "rating": 2861
+   },
+   "year": 2019,
+   "month": "2019-05"
+  },
+  {
+   "uci": "d2d4",
+   "id": "vAgJyYai",
+   "winner": "white",
+   "black": {
+    "name": "Aronian, Levon",
+    "rating": 2820
+   },
+   "white": {
+    "name": "Kramnik, Vladimir",
+    "rating": 2801
+   },
+   "year": 2012,
+   "month": "2012-04"
+  },
+  {
+   "uci": "f1b5",
+   "id": "35EuEaWc",
+   "winner": null,
+   "black": {
+    "name": "Ding Liren",
+    "rating": 2778
+   },
+   "white": {
+    "name": "Carlsen, M.",
+    "rating": 2843
+   },
+   "year": 2018,
+   "month": "2018-04"
+  },
+  {
+   "uci": "h2h3",
+   "id": "bTsonwcC",
+   "winner": null,
+   "black": {
+    "name": "So, W..",
+    "rating": 2770
+   },
+   "white": {
+    "name": "Carlsen, M..",
+    "rating": 2847
+   },
+   "year": 2021,
+   "month": "2021-03"
+  },
+  {
+   "uci": "a2a4",
+   "id": "T1kk4rU2",
+   "winner": "white",
+   "black": {
+    "name": "So, W..",
+    "rating": 2770
+   },
+   "white": {
+    "name": "Carlsen, M..",
+    "rating": 2847
+   },
+   "year": 2021,
+   "month": "2021-03"
+  },
+  {
+   "uci": "a2a3",
+   "id": "NXnPLahb",
+   "winner": "black",
+   "black": {
+    "name": "Kramnik, V.",
+    "rating": 2792
+   },
+   "white": {
+    "name": "Caruana, F.",
+    "rating": 2816
+   },
+   "year": 2018,
+   "month": "2018-06"
+  },
+  {
+   "uci": "d2d4",
+   "id": "ldFyaZw6",
+   "winner": null,
+   "black": {
+    "name": "Caruana, F.",
+    "rating": 2795
+   },
+   "white": {
+    "name": "Nakamura, Hi",
+    "rating": 2810
+   },
+   "year": 2025,
+   "month": "2025-12"
+  },
+  {
+   "uci": "d2d4",
+   "id": "ZT1D1nb6",
+   "winner": null,
+   "black": {
+    "name": "Topalov, V.",
+    "rating": 2740
+   },
+   "white": {
+    "name": "Carlsen, M.",
+    "rating": 2861
+   },
+   "year": 2019,
+   "month": "2019-05"
+  }
+ ],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game"
+ },
+ "_query": "https://explorer.lichess.ovh/masters?play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6&moves=20&topGames=15"
+}

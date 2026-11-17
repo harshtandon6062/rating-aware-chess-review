@@ -1,0 +1,235 @@
+{
+ "white": 26143,
+ "draws": 3499,
+ "black": 23477,
+ "moves": [
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 923,
+   "white": 11802,
+   "draws": 1413,
+   "black": 9462,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Italian Variation"
+   }
+  },
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 915,
+   "white": 4705,
+   "draws": 709,
+   "black": 4348,
+   "game": null,
+   "opening": {
+    "eco": "C48",
+    "name": "Four Knights Game: Spanish Variation"
+   }
+  },
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 938,
+   "white": 3617,
+   "draws": 450,
+   "black": 2935,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Scotch Variation"
+   }
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 925,
+   "white": 2764,
+   "draws": 408,
+   "black": 2915,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1d3",
+   "san": "Bd3",
+   "averageRating": 914,
+   "white": 561,
+   "draws": 86,
+   "black": 643,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3e5",
+   "san": "Nxe5",
+   "averageRating": 901,
+   "white": 378,
+   "draws": 67,
+   "black": 490,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Halloween Gambit"
+   }
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 907,
+   "white": 349,
+   "draws": 65,
+   "black": 375,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 924,
+   "white": 335,
+   "draws": 51,
+   "black": 321,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Naroditsky Variation"
+   }
+  },
+  {
+   "uci": "f3g5",
+   "san": "Ng5",
+   "averageRating": 919,
+   "white": 289,
+   "draws": 42,
+   "black": 279,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g3",
+   "san": "g3",
+   "averageRating": 922,
+   "white": 278,
+   "draws": 36,
+   "black": 287,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Glek System"
+   }
+  },
+  {
+   "uci": "b2b3",
+   "san": "b3",
+   "averageRating": 930,
+   "white": 216,
+   "draws": 34,
+   "black": 272,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a3",
+   "san": "a3",
+   "averageRating": 942,
+   "white": 194,
+   "draws": 23,
+   "black": 187,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Gunsberg Variation"
+   }
+  },
+  {
+   "uci": "d1e2",
+   "san": "Qe2",
+   "averageRating": 906,
+   "white": 125,
+   "draws": 28,
+   "black": 207,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h3",
+   "san": "h3",
+   "averageRating": 938,
+   "white": 129,
+   "draws": 16,
+   "black": 123,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a4",
+   "san": "a4",
+   "averageRating": 908,
+   "white": 82,
+   "draws": 16,
+   "black": 101,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h4",
+   "san": "h4",
+   "averageRating": 903,
+   "white": 66,
+   "draws": 16,
+   "black": 117,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3b5",
+   "san": "Nb5",
+   "averageRating": 893,
+   "white": 71,
+   "draws": 9,
+   "black": 109,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "b2b4",
+   "san": "b4",
+   "averageRating": 908,
+   "white": 62,
+   "draws": 10,
+   "black": 87,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g4",
+   "san": "g4",
+   "averageRating": 913,
+   "white": 50,
+   "draws": 7,
+   "black": 71,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3h4",
+   "san": "Nh4",
+   "averageRating": 879,
+   "white": 22,
+   "draws": 3,
+   "black": 43,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6&speeds=classical&ratings=0&moves=20&topGames=0&recentGames=0"
+}

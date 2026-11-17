@@ -1,0 +1,235 @@
+{
+ "white": 1462011,
+ "draws": 178977,
+ "black": 1339465,
+ "moves": [
+  {
+   "uci": "f1c4",
+   "san": "Bc4",
+   "averageRating": 862,
+   "white": 731436,
+   "draws": 82818,
+   "black": 632394,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Italian Variation"
+   }
+  },
+  {
+   "uci": "f1b5",
+   "san": "Bb5",
+   "averageRating": 851,
+   "white": 254784,
+   "draws": 34855,
+   "black": 236085,
+   "game": null,
+   "opening": {
+    "eco": "C48",
+    "name": "Four Knights Game: Spanish Variation"
+   }
+  },
+  {
+   "uci": "d2d4",
+   "san": "d4",
+   "averageRating": 879,
+   "white": 202077,
+   "draws": 23146,
+   "black": 167686,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Scotch Variation"
+   }
+  },
+  {
+   "uci": "d2d3",
+   "san": "d3",
+   "averageRating": 853,
+   "white": 125265,
+   "draws": 17966,
+   "black": 133387,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3e5",
+   "san": "Nxe5",
+   "averageRating": 848,
+   "white": 27297,
+   "draws": 3202,
+   "black": 28908,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Halloween Gambit"
+   }
+  },
+  {
+   "uci": "f1d3",
+   "san": "Bd3",
+   "averageRating": 827,
+   "white": 22226,
+   "draws": 3322,
+   "black": 27457,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f1e2",
+   "san": "Be2",
+   "averageRating": 843,
+   "white": 18010,
+   "draws": 2585,
+   "black": 19236,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3d5",
+   "san": "Nd5",
+   "averageRating": 859,
+   "white": 14761,
+   "draws": 1873,
+   "black": 15898,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Naroditsky Variation"
+   }
+  },
+  {
+   "uci": "f3g5",
+   "san": "Ng5",
+   "averageRating": 834,
+   "white": 11280,
+   "draws": 1315,
+   "black": 12755,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g3",
+   "san": "g3",
+   "averageRating": 874,
+   "white": 11590,
+   "draws": 1422,
+   "black": 11746,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Glek System"
+   }
+  },
+  {
+   "uci": "a2a3",
+   "san": "a3",
+   "averageRating": 895,
+   "white": 11448,
+   "draws": 1247,
+   "black": 9978,
+   "game": null,
+   "opening": {
+    "eco": "C47",
+    "name": "Four Knights Game: Gunsberg Variation"
+   }
+  },
+  {
+   "uci": "b2b3",
+   "san": "b3",
+   "averageRating": 856,
+   "white": 7660,
+   "draws": 1026,
+   "black": 8927,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h3",
+   "san": "h3",
+   "averageRating": 891,
+   "white": 7008,
+   "draws": 813,
+   "black": 6531,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "d1e2",
+   "san": "Qe2",
+   "averageRating": 813,
+   "white": 4971,
+   "draws": 854,
+   "black": 7576,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "c3b5",
+   "san": "Nb5",
+   "averageRating": 803,
+   "white": 2925,
+   "draws": 497,
+   "black": 4464,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "h2h4",
+   "san": "h4",
+   "averageRating": 803,
+   "white": 2115,
+   "draws": 438,
+   "black": 3181,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "a2a4",
+   "san": "a4",
+   "averageRating": 806,
+   "white": 1853,
+   "draws": 383,
+   "black": 2917,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "b2b4",
+   "san": "b4",
+   "averageRating": 794,
+   "white": 1522,
+   "draws": 318,
+   "black": 2687,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "g2g4",
+   "san": "g4",
+   "averageRating": 795,
+   "white": 1413,
+   "draws": 298,
+   "black": 2583,
+   "game": null,
+   "opening": null
+  },
+  {
+   "uci": "f3h4",
+   "san": "Nh4",
+   "averageRating": 786,
+   "white": 706,
+   "draws": 172,
+   "black": 1421,
+   "game": null,
+   "opening": null
+  }
+ ],
+ "recentGames": [],
+ "topGames": [],
+ "opening": {
+  "eco": "C47",
+  "name": "Four Knights Game"
+ },
+ "_query": "https://explorer.lichess.ovh/lichess?variant=standard&play=e2e4%2Ce7e5%2Cg1f3%2Cb8c6%2Cb1c3%2Cg8f6&speeds=rapid&ratings=0&moves=20&topGames=0&recentGames=0"
+}
